@@ -54,18 +54,6 @@ permalink: /phonicsplusapp/
     <li>Ensure students have mastered key pre-code high-frequency words for a strong start in reading.</li>
 </ul>
 
-<h2>How might educators use this tool?</h2>
-<div class="video-embed">
-  <iframe
-    src="" 
-    title="Video Comming Soon"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    referrerpolicy="strict-origin-when-cross-origin"
-    allowfullscreen
-    loading="lazy">
-  </iframe>
-</div>
-
 <h2>Using this tool with Phonics Plus</h2>
 <p>Phonics Plus is the Department of Education's structured literacy program for early reading, aligned with the Victorian approach to teaching reading from Foundation to Level 2. Schools may use it or another program that aligns with that approach. For the official program, lesson plans and guidance, start with the Department's pages:</p>
 <ul>
