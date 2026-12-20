@@ -5,12 +5,12 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "{{ page.title }}",
-  "description": "{{ page.share-description }}",
-  "image": "{{ page.share-img | absolute_url }}",
-  "author": "{{ site.author }}",
-  "datePublished": "{{ page.date | date_to_xmlschema }}"
+  "@type": "WebPage",
+  "name": "{{ page.share-title | default: page.title | default: site.title | strip_html | escape }}",
+  "description": "{{ page.share-description | default: site.description | strip_html | escape }}",
+  "url": "{{ page.url | absolute_url }}",
+  "inLanguage": "en-AU",
+  "isPartOf": { "@type": "WebSite", "name": "{{ site.title | escape }}", "url": "{{ site.url }}" }
 }
 </script>
 
@@ -165,8 +165,10 @@
   {% else %}
   <meta name="twitter:card" content="summary">
   {% endif %}
+  {% if site.social-network-links.twitter %}
   <meta name="twitter:site" content="@{{ site.social-network-links.twitter }}">
   <meta name="twitter:creator" content="@{{ site.social-network-links.twitter }}">
+  {% endif %}
 
   <meta property="twitter:title" content="{{ title }}">
   <meta property="twitter:description" content="{{ description }}">

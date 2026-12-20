@@ -1,8 +1,8 @@
 ---
 layout: page
-share-title: "Phonics Plus data analysis"
-share-description: "Phonics Plus student tracking and analysis"
-share-img: /assets/img/phonicsplusbanner.png'
+share-title: "Phonics Plus Dashboard: free phonics tracking spreadsheet"
+share-description: "Free Google Sheets dashboard to track student phonics achievement across Foundation, Level 1 and Level 2 Phonics Plus sets."
+share-img: /assets/img/phonicsplusbanner.png
 permalink: /phonicsplussheet/
 ---
 <div class="hero-header">
@@ -11,8 +11,8 @@ permalink: /phonicsplussheet/
 <h2 style="font-style: italic;">The spreadsheet version of this tool</h2>
 <h1>Monitor student achievement in decoding and identify explicit teaching & learning opportunities</h1>
 <div style="display: flex; align-items: baseline; gap: 10px;">
-  <h3>Aligns with 'Phonics Plus' from DET</h3>
-  <h6 style="font-weight: 300;">(or any SATPIN sequenced S.S.P.P)</h6>
+  <h3>Designed for the Victorian Department of Education's Phonics Plus program</h3>
+  <h6 style="font-weight: 300;">(or any SATPIN-sequenced systematic synthetic phonics program)</h6>
 </div>
 <div class="flex-columns" style="display: flex; gap: 20px; text-align: center;">
   <!-- Column 1 -->
@@ -23,7 +23,7 @@ permalink: /phonicsplussheet/
 
 
 <p class="center-text">
-  <img src="{{ '/assets/img/phonicsplusbanner.png' | relative_url }}" alt="Phonics Plus Banner" />
+  <img src="{{ '/assets/img/phonicsplusbanner.png' | relative_url }}" alt="Phonics Plus Dashboard spreadsheet showing student phonics results by set" />
 </p>
 
 <h2>What can you do with this tool?</h2>
@@ -43,7 +43,7 @@ permalink: /phonicsplussheet/
   <!-- Column 1 -->
   <div style="flex: 1;">
     <h3>Word List</h3>
-    <img src="{{ site.baseurl }}/assets/img/wordlist.png" alt="Word List" style="width: 100%; height: auto; max-width: 400px;">
+    <img src="{{ site.baseurl }}/assets/img/wordlist.png" alt="Phonics Plus word list slides" style="width: 100%; height: auto; max-width: 400px;">
     <br>
    <a href="https://docs.google.com/presentation/d/1e758EAlGGEDwpM00d1RHXDyDBIahm2bJ/edit?usp=sharing&ouid=112539120221518128339&rtpof=true&sd=true" class="btn btn-primary" download>Download</a>
   </div>
@@ -51,7 +51,7 @@ permalink: /phonicsplussheet/
   <!-- Column 2 -->
   <div style="flex: 1;">
     <h3>Flashcards</h3>
-    <img src="{{ site.baseurl }}/assets/img/flashcards.png" alt="Flashcards" style="width: 100%; height: auto; max-width: 400px;">
+    <img src="{{ site.baseurl }}/assets/img/flashcards.png" alt="Phonics Plus flashcard slides" style="width: 100%; height: auto; max-width: 400px;">
     <br>
     <a href="https://docs.google.com/presentation/d/1vrRJf9vE7uOIpofzAYTm8rdfZwzhRYnj/edit?usp=sharing&ouid=112539120221518128339&rtpof=true&sd=true" class="btn btn-primary" download>Download</a>
   </div>
@@ -82,3 +82,5 @@ permalink: /phonicsplussheet/
     loading="lazy">
   </iframe>
 </div>
+
+<p><em>An independent resource made by a Victorian teacher. It is not an official Department of Education product and is not endorsed by the Department. See <a href="{{ '/licence/' | relative_url }}">licence and attribution</a>.</em></p>

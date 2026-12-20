@@ -1,7 +1,9 @@
 ---
 layout: page
-share-title: "Phonics Plus App"
-share-description: "Phonics Plus App for student tracking and analysis"
+share-title: "Phonics Plus App: free phonics assessment and tracking tool"
+share-description: "Free, offline phonics assessment and tracking tool for teachers using Phonics Plus (Foundation, Level 1 and Level 2). Track decoding mastery, group students and print word lists."
+head-extra:
+  - jsonld-phonicsplusapp.html
 share-img: /assets/img/phonicsplus-groups.png
 permalink: /phonicsplusapp/
 ---
@@ -10,8 +12,9 @@ permalink: /phonicsplusapp/
 </div>
 <h1>Monitor student achievement in decoding and identify explicit teaching & learning opportunities</h1>
 <div style="display: flex; align-items: baseline; gap: 10px;">
-  <h3>Aligns with 'Phonics Plus' from DET and any other commerical SATPIN sequenced structured synthetic phonics program.</h3>
+  <h3>Designed for the Victorian Department of Education's Phonics Plus program (Foundation, Level 1 and Level 2), and adaptable to other systematic synthetic phonics programs that align with the Victorian approach to reading.</h3>
 </div>
+<p><em>An independent tool made by a Victorian teacher. It is not an official Department of Education product and is not endorsed by the Department. See <a href="{{ '/licence/' | relative_url }}">licence and attribution</a>.</em></p>
 <div class="flex-columns" style="display: flex; gap: 20px; text-align: center;">
   <!-- Column 1 -->
   <div style="flex: 1;">
@@ -34,7 +37,7 @@ permalink: /phonicsplusapp/
 </p>
 
 <h2>Description</h2>
-<p>A free tool to monitor student achievement in decoding and identify explicit teaching & learning opportunities.</p>
+<p>A free phonics assessment and tracking tool to monitor student achievement in decoding and identify explicit teaching & learning opportunities. It follows the 36-set sequence used in Phonics Plus, from Foundation through Level 2, and works with any SATPIN-sequenced systematic synthetic phonics program.</p>
 
 <p>A 100% local, offline-capable reading assessment platform for primary school teachers to track student mastery of phonics skills and high-frequency words. All data is stored locally on your computer and nothing is sent anywhere. Nothing to install: open it in Chrome or Edge, add your students and start assessing. Link a data file on first use so your records survive if the browser is cleared.</p>
 
@@ -51,8 +54,6 @@ permalink: /phonicsplusapp/
     <li>Ensure students have mastered key pre-code high-frequency words for a strong start in reading.</li>
 </ul>
 
-<h3>Source for the previous Windows version on <a href="https://github.com/Carrington2000/phonicstracker" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #007bff;">Github</a></h3>
-
 <h2>How might educators use this tool?</h2>
 <div class="video-embed">
   <iframe
@@ -64,3 +65,21 @@ permalink: /phonicsplusapp/
     loading="lazy">
   </iframe>
 </div>
+
+<h2>Using this tool with Phonics Plus</h2>
+<p>Phonics Plus is the Department of Education's structured literacy program for early reading, aligned with the Victorian approach to teaching reading from Foundation to Level 2. Schools may use it or another program that aligns with that approach. For the official program, lesson plans and guidance, start with the Department's pages:</p>
+<ul>
+  <li><a href="https://vic.gov.au/victorian-teaching-and-learning-information-parents" target="_blank" rel="noopener noreferrer">Victorian teaching and learning information (vic.gov.au)</a></li>
+  <li><a href="https://www.academy.vic.gov.au/resources/teaching-reading-phonics" target="_blank" rel="noopener noreferrer">Teaching reading and phonics (Victorian Academy of Teaching and Leadership)</a></li>
+  <li><a href="{{ '/phonicsplus-support/' | relative_url }}">Implementing Phonics Plus: questions and answers</a></li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>Is my student data safe?</h3>
+<p>All data stays on your device. The tool makes no network requests and nothing is uploaded. Link a data file on first use and keep regular backups, because browsers can clear their own storage.</p>
+<h3>Which browsers work?</h3>
+<p>Chrome and Edge give the full experience, including linking a data file. Other browsers can open the tool but do not support linked data files.</p>
+<h3>Can I use it with a program other than Phonics Plus?</h3>
+<p>Yes. Any systematic synthetic phonics program that teaches graphemes in a similar sequence can be tracked set by set.</p>
+<h3>Is it free?</h3>
+<p>Yes. Please read the <a href="{{ '/licence/' | relative_url }}">licence and attribution</a> page for how to credit it.</p>

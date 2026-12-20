@@ -25,7 +25,8 @@ title-img: /assets/img/logo.png
 author: "aaron.johnson@education.vic.gov.au"
 
 
-description: "Free tools to save teachers time and generate actionable data"
+description: "Free phonics assessment and tracking tools for primary teachers, made by a Victorian teacher: Phonics Plus app and dashboard, plus numeracy and reading tools."
+language: "en-AU"
 keywords: "teaching, numeracy, curriculum, school data, assessment, Phonics Plus, Science of Reading, Ochre Maths, Ochre Education, Ochre"
 
 
@@ -38,6 +39,7 @@ navbar-links:
   Literacy:
     - Phonics Plus (app version): "/phonicsplusapp/"
     - Phonics Plus (spreadsheet version): "/phonicsplussheet/"
+    - Implementing Phonics Plus: "/phonicsplus-support/"
     - Fountas & Pinnell Tracker: "/fandp/"
     # - NAPLAN Writing Moderation: "/writingmoderation/"
     # - South Australian Spelling Test Analysis: "/sast/"
