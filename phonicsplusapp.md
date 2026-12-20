@@ -15,8 +15,11 @@ permalink: /phonicsplusapp/
 <div class="flex-columns" style="display: flex; gap: 20px; text-align: center;">
   <!-- Column 1 -->
   <div style="flex: 1;">
-    <a href="https://github.com/Carrington2000/phonicstracker/releases/download/phonicstrack/Phonics.Track.exe" class="btn btn-primary" download>
-        Download
+    <a href="{{ '/phonicsplusapp/tool/' | relative_url }}" class="btn btn-primary">
+        Open Phonics Track
+    </a>
+    <a href="{{ '/assets/files/PhonicsTrack-Quick-Start.pdf' | relative_url }}" class="btn btn-default" target="_blank" rel="noopener">
+        Quick start guide (PDF)
     </a>
 
   </div>
@@ -30,7 +33,7 @@ permalink: /phonicsplusapp/
 <h2>Description</h2>
 <p>A free tool to monitor student achievement in decoding and identify explicit teaching & learning opportunities.</p>
 
-<p>A 100% local, offline-capable reading assessment platform for primary school teachers to track student mastery of phonics skills and high-frequency words. All data is stored locally. No external APIs or internet connection required.</p>
+<p>A 100% local, offline-capable reading assessment platform for primary school teachers to track student mastery of phonics skills and high-frequency words. All data is stored locally on your computer and nothing is sent anywhere. Nothing to install: open it in Chrome or Edge, add your students and start assessing. Link a data file on first use so your records survive if the browser is cleared.</p>
 
 <p>Designed for teachers, E.S, tutors, and parents, to assess, monitor and track progress in decoding in an efficient and simple system.</p>
 
@@ -40,13 +43,12 @@ permalink: /phonicsplusapp/
     <li>Confidently track individual progress to inform timely teaching decisions.</li>
     <li>Stay effortlessly updated on priority students without extra admin work.</li>
     <li>Pinpoint each learner’s strengths and growth areas to guide targeted instruction.</li>
-    <li>Match students with the most appropriate decodable readers to accelerate progress.</li>
     <li>Spot gaps early and act quickly with focused intervention strategies.</li>
     <li>Group or pair students at similar achievement levels to maximise peer learning opportunities.</li>
     <li>Ensure students have mastered key pre-code high-frequency words for a strong start in reading.</li>
 </ul>
 
-<h3>View full source on <a href="https://github.com/Carrington2000/phonicstracker" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #007bff;">Github</a></h3>
+<h3>Source for the previous Windows version on <a href="https://github.com/Carrington2000/phonicstracker" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #007bff;">Github</a></h3>
 
 <h2>How might educators use this tool?</h2>
 <div class="video-embed">
