@@ -42,7 +42,7 @@ navbar-links:
     - Implementing Phonics Plus: "/phonicsplus-support/"
     - Spelling & Fluency Practice F-6: "/spellingfluency/"
     - Fountas & Pinnell Tracker: "/fandp/"
-    # - NAPLAN Writing Moderation: "/writingmoderation/"
+    - Writing Moderation Dashboard: "/writingmoderation/"
     # - South Australian Spelling Test Analysis: "/sast/"
     # - Spelling Test Tracking: "/stt/"
   Numeracy:

@@ -21,6 +21,8 @@ permalink: /licence/
 
 <p>The Spelling and Fluency Practice F–6 slides list words and decodable sentences that follow the sequence of the Department's Phonics Plus (F–2) and Literacy Skills (3–6) Victorian Lesson Plans. The underlying lesson content remains © State of Victoria (Department of Education), and the slides are shared independently, not as an official Department product.</p>
 
+<p>The Writing Moderation Dashboard uses the criteria and score ranges of the NAPLAN Persuasive and Narrative writing marking guides published by the Australian Curriculum, Assessment and Reporting Authority (ACARA), which are made available under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 licence</a>. The plain-English rubric adapts that material, and it is shared independently, not as an ACARA or Department product. The Writing Rope is a trademark of Joan Sedita (Keys to Literacy), and this site is not affiliated with it.</p>
+
 <h2>Using and sharing these tools</h2>
 <p>These tools are free for teachers, education support staff, tutors and parents. Please credit the original work when you share it, and link back to this site instead of re-hosting copies so that people always get the current version. Do not present these tools as official Department resources.</p>
 <p>The Department <a href="https://www2.education.vic.gov.au/pal/intellectual-property-and-copyright/policy" target="_blank" rel="noopener noreferrer">holds the intellectual property</a> in work its employees create, and its guidance encourages sharing original teaching materials under a Creative Commons licence.</p>
