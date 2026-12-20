@@ -37,7 +37,7 @@ keywords: "teaching, numeracy, curriculum, school data, assessment, Phonics Plus
 navbar-links:
   Literacy:
     - Phonics Plus (app version): "/phonicsplusapp/"
-    - Phonics Track (Spreadsheet Version): "/phonicsplussheet/"
+    - Phonics Plus (spreadsheet version): "/phonicsplussheet/"
     - Fountas & Pinnell Tracker: "/fandp/"
     # - NAPLAN Writing Moderation: "/writingmoderation/"
     # - South Australian Spelling Test Analysis: "/sast/"

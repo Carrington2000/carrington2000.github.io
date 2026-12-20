@@ -6,7 +6,7 @@ share-img: /assets/img/phonicsplusbanner.png'
 permalink: /phonicsplussheet/
 ---
 <div class="hero-header">
-  <h1 class="hero-title">Phonics Track Dashboard</h1>
+  <h1 class="hero-title">Phonics Plus Dashboard</h1>
 </div>
 <h2 style="font-style: italic;">The spreadsheet version of this tool</h2>
 <h1>Monitor student achievement in decoding and identify explicit teaching & learning opportunities</h1>

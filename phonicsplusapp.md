@@ -1,7 +1,7 @@
 ---
 layout: page
-share-title: "Phonics Track App"
-share-description: "Phonics Track App for student tracking and analysis"
+share-title: "Phonics Plus App"
+share-description: "Phonics Plus App for student tracking and analysis"
 share-img: /assets/img/phonicsplusapp.png'
 permalink: /phonicsplusapp/
 ---
@@ -16,9 +16,9 @@ permalink: /phonicsplusapp/
   <!-- Column 1 -->
   <div style="flex: 1;">
     <a href="{{ '/phonicsplusapp/tool/' | relative_url }}" class="btn btn-primary">
-        Open Phonics Track
+        Open Phonics Plus App
     </a>
-    <a href="{{ '/assets/files/PhonicsTrack-Quick-Start.pdf' | relative_url }}" class="btn btn-default" target="_blank" rel="noopener">
+    <a href="{{ '/assets/files/PhonicsPlus-Quick-Start.pdf' | relative_url }}" class="btn btn-default" target="_blank" rel="noopener">
         Quick start guide (PDF)
     </a>
 

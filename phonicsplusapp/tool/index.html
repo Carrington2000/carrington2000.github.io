@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Phonics Plus Tracker</title><meta name="version" content="1.0"><style>:root{--blue:#457db0;--blue-d:#2f5f8a;--pale:#cfe2f3;--red:#ff3d00;--ink:#1d2733;--mute:#5d6b7a;--line:#d9e2ec;--bg:#f6f9fc;--ok:#1e8e3e;--warn:#b26a00;--bad:#c5221f}
+<title>Phonics Plus App</title><meta name="version" content="1.0"><style>:root{--blue:#457db0;--blue-d:#2f5f8a;--pale:#cfe2f3;--red:#ff3d00;--ink:#1d2733;--mute:#5d6b7a;--line:#d9e2ec;--bg:#f6f9fc;--ok:#1e8e3e;--warn:#b26a00;--bad:#c5221f}
 *{box-sizing:border-box}html{font-size:16px}
 body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.4}
 #app{max-width:1080px;margin:0 auto;padding:0 12px 48px}
@@ -138,9 +138,9 @@ dialog#wl,dialog#help{width:min(640px,94vw);max-height:90vh;border:1px solid var
     return { schema: SCHEMA, createdAt: now, savedAt: now, lastBackupAt: null, settings: { ...DEFAULT_SETTINGS }, students: [], assessments: [] };
   }
   function validateData(d) {
-    if (!d || typeof d !== 'object') throw new Error('Not a PhonicsTrack data file.');
+    if (!d || typeof d !== 'object') throw new Error('Not a Phonics Plus data file.');
     if (typeof d.schema !== 'number') throw new Error('Missing schema version.');
-    if (d.schema > SCHEMA) throw new Error('This file was made by a newer version of PhonicsTrack.');
+    if (d.schema > SCHEMA) throw new Error('This file was made by a newer version of Phonics Plus.');
     if (!Array.isArray(d.students) || !Array.isArray(d.assessments)) throw new Error('Data file is damaged (students or assessments missing).');
     return true;
   }
@@ -491,11 +491,11 @@ dialog#wl,dialog#help{width:min(640px,94vw);max-height:90vh;border:1px solid var
       } catch (e) { this.fileState = 'error'; return false; }
     }
     async linkNewFile() {
-      this.handle = await window.showSaveFilePicker({ suggestedName: 'PhonicsTrack-data.json', types: [{ description: 'PhonicsTrack data', accept: { 'application/json': ['.json'] } }] });
+      this.handle = await window.showSaveFilePicker({ suggestedName: 'PhonicsPlus-data.json', types: [{ description: 'Phonics Plus data', accept: { 'application/json': ['.json'] } }] });
       await this._set('fileHandle', this.handle); this.fileState = 'linked'; await this._writeFile(await this._payload()); this.status('saved');
     }
     async linkExistingFile() {
-      const [h] = await window.showOpenFilePicker({ types: [{ description: 'PhonicsTrack data', accept: { 'application/json': ['.json'] } }] });
+      const [h] = await window.showOpenFilePicker({ types: [{ description: 'Phonics Plus data', accept: { 'application/json': ['.json'] } }] });
       this.handle = h; this.fileProblem = null; const r = await this._syncFile(true);
       if (this.fileProblem === 'encrypted') { this.handle = null; this.fileState = 'none'; throw new Error('That data file is encrypted, and this tool does not have its passphrase yet. Use "Restore a backup" on the Data & settings tab, choose this same file and enter its passphrase, then link it again. The file has not been changed.'); }
       await this._set('fileHandle', h); this.status('saved'); return r;
@@ -575,7 +575,7 @@ dialog#wl,dialog#help{width:min(640px,94vw);max-height:90vh;border:1px solid var
         }
       });
       const n = pages.length - first;
-      for (let k = 0; k < n; k++) pages[first + k].ops.push({ t: 'text', x: PAGE.mx, y: PAGE.h - 34, size: 9, text: 'PhonicsTrack  -  ' + sh.title + '  -  page ' + (k + 1) + ' of ' + n, gray: 0.5 });
+      for (let k = 0; k < n; k++) pages[first + k].ops.push({ t: 'text', x: PAGE.mx, y: PAGE.h - 34, size: 9, text: 'Phonics Plus App  -  ' + sh.title + '  -  page ' + (k + 1) + ' of ' + n, gray: 0.5 });
     });
     return pages;
   }
@@ -608,7 +608,7 @@ dialog#wl,dialog#help{width:min(640px,94vw);max-height:90vh;border:1px solid var
       objs[cn] = '<< /Length ' + st.length + ' >>\nstream\n' + st + 'endstream';
     });
     objs[2] = '<< /Type /Pages /Kids [' + kids.join(' ') + '] /Count ' + pages.length + ' >>';
-    objs[5] = '<< /Title (' + esc((meta && meta.title) || 'Phonics word lists') + ') /Producer (PhonicsTrack) >>';
+    objs[5] = '<< /Title (' + esc((meta && meta.title) || 'Phonics word lists') + ') /Producer (Phonics Plus App) >>';
     let out = '%PDF-1.4\n'; const offs = [];
     for (let i = 1; i < objs.length; i++) { offs[i] = out.length; out += i + ' 0 obj\n' + objs[i] + '\nendobj\n'; }
     const xref = out.length;
@@ -662,7 +662,7 @@ dialog#wl,dialog#help{width:min(640px,94vw);max-height:90vh;border:1px solid var
   function updateBadge() { const o = document.getElementById('savebadge'); if (o) o.replaceWith(saveBadge()); }
   function header() {
     const tabs = [['groups', 'Today\u2019s groups'], ['grid', 'Class overview'], ['students', 'Students'], ['assess', 'Assess'], ['student', 'Student view'], ['data', 'Data & settings']];
-    return h('header', {}, h('div', { class: 'brand' }, h('b', {}, 'Phonics Plus'), h('span', {}, ' tracker')),
+    return h('header', {}, h('div', { class: 'brand' }, h('b', {}, 'Phonics Plus'), h('span', {}, ' App')),
       h('nav', {}, tabs.map(([k, l]) => h('button', { class: 'tab' + (ui.tab === k ? ' on' : ''), 'data-tab': k, onclick: () => { ui.tab = k; ui.msg = null; render(); } }, l))),
       h('button', { class: 'primary', id: 'wlbtn', onclick: openWordLists }, 'Word lists'), saveBadge());
   }
@@ -674,7 +674,7 @@ dialog#wl,dialog#help{width:min(640px,94vw);max-height:90vh;border:1px solid var
     if (store.fileState === 'needs-permission') out.push(h('div', { class: 'msg warn' }, 'Your data file needs permission to save again. ', h('button', { onclick: async () => { const r = await store.reconnectFile(); if (r) ui.msg = { text: 'Loaded newer data from your file.', kind: 'ok' }; render(); } }, 'Reconnect file')));
     const empty = !d.students.length && !d.assessments.length;
     if (store.fileSupported() && store.fileState === 'none') {
-      if (empty) out.push(h('div', { class: 'msg warn' }, h('span', {}, 'Starting empty. If you have used PhonicsTrack before and your students are missing (for example the browser\u2019s site data was cleared), reopen your saved data file or a backup.'), h('button', { id: 'openfile', onclick: openExisting }, 'Open my data file\u2026'), h('button', { onclick: () => { ui.tab = 'data'; render(); } }, 'Restore a backup')));
+      if (empty) out.push(h('div', { class: 'msg warn' }, h('span', {}, 'Starting empty. If you have used Phonics Plus before and your students are missing (for example the browser\u2019s site data was cleared), reopen your saved data file or a backup.'), h('button', { id: 'openfile', onclick: openExisting }, 'Open my data file\u2026'), h('button', { onclick: () => { ui.tab = 'data'; render(); } }, 'Restore a backup')));
       else if (d.assessments.length && !ui.noFileDismissed) out.push(h('div', { class: 'msg warn', id: 'nofilewarn' }, h('span', {}, 'Your data is only stored in this browser. Clearing the browser\u2019s site data, or a school profile that resets, would erase it. Save a copy to a data file (best in a OneDrive or Google Drive folder).'), h('button', { class: 'primary', id: 'createfile', onclick: linkNew }, 'Create data file\u2026'), h('button', { class: 'ghost', onclick: () => { ui.noFileDismissed = true; render(); } }, 'Not now')));
     }
     if (d.assessments.length && store.fileState !== 'linked' && (!d.lastBackupAt || C.daysBetween(d.lastBackupAt.slice(0, 10), C.todayStr()) > 14))
@@ -710,7 +710,7 @@ dialog#wl,dialog#help{width:min(640px,94vw);max-height:90vh;border:1px solid var
   const printSheets = (sheets) => doPrint(sheets.map(sheetNode), false);
   function downloadPdf(sheets, name) {
     const bytes = window.PTPdf.build(sheets, { title: sheets.length === 1 ? sheets[0].title : 'Phonics word lists' });
-    const a = h('a', { href: URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' })), download: 'PhonicsTrack-' + name.replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '') + '-' + C.todayStr() + '.pdf' });
+    const a = h('a', { href: URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' })), download: 'PhonicsPlus-' + name.replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '') + '-' + C.todayStr() + '.pdf' });
     document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
   }
   const allGroups = () => { const r = C.buildGroups(D(), content, { className: ui.className }); return { r, list: r.teach.concat(r.assess) }; };
@@ -908,7 +908,7 @@ dialog#wl,dialog#help{width:min(640px,94vw);max-height:90vh;border:1px solid var
     return h('section', {},
       h('div', { class: 'card' }, h('h2', {}, 'Your data'), h('p', {}, d.students.length + ' students · ' + d.assessments.length + ' results · last backup: ' + (d.lastBackupAt ? new Date(d.lastBackupAt).toLocaleDateString() : 'never')),
         h('p', { class: 'hint' }, 'Everything is saved on this device only, automatically, every time you change something. Nothing is sent anywhere. Download a backup regularly and keep it somewhere safe.'),
-        h('div', { class: 'row' }, h('button', { class: 'primary', id: 'backupbtn', onclick: async () => { const text = await store.backupText(); const a = h('a', { href: URL.createObjectURL(new Blob([text], { type: 'application/json' })), download: 'PhonicsTrack-backup-' + C.todayStr() + '.json' }); document.body.append(a); a.click(); a.remove(); mutate(() => store.markBackedUp()); say('Backup downloaded. Keep the file somewhere safe.'); } }, 'Download backup')),
+        h('div', { class: 'row' }, h('button', { class: 'primary', id: 'backupbtn', onclick: async () => { const text = await store.backupText(); const a = h('a', { href: URL.createObjectURL(new Blob([text], { type: 'application/json' })), download: 'PhonicsPlus-backup-' + C.todayStr() + '.json' }); document.body.append(a); a.click(); a.remove(); mutate(() => store.markBackedUp()); say('Backup downloaded. Keep the file somewhere safe.'); } }, 'Download backup')),
         h('details', {}, h('summary', {}, 'Restore from a backup'), h('div', { class: 'row' }, restoreIn, restorePass,
           h('button', { id: 'restorebtn', onclick: async () => { const f = restoreIn.files[0]; if (!f) return say('Choose a backup file first.', 'bad'); if (!confirm('Replace everything on this device with the contents of this backup? A snapshot of the current data is kept first.')) return;
             try { const r = await store.importText(await f.text(), restorePass.value); say('Restored ' + r.students + ' students and ' + r.assessments + ' results.'); } catch (e) { say(e.message, 'bad'); } } }, 'Restore')))),
@@ -940,7 +940,7 @@ dialog#wl,dialog#help{width:min(640px,94vw);max-height:90vh;border:1px solid var
     const p = h('input', { type: 'password', id: 'unlockpass', placeholder: 'Passphrase', autocomplete: 'current-password', autofocus: true });
     const go = async () => { try { const r = await store.unlock(p.value); ui.locked = false; ui.lockError = ''; if (r.restoredFromFile) ui.msg = { text: 'Loaded newer data from your data file.', kind: 'ok' }; render(); } catch (e) { ui.lockError = e.message; render(); } };
     p.addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); });
-    return h('div', { class: 'lock card' }, h('h2', {}, 'PhonicsTrack is locked'), h('p', { class: 'hint' }, 'Enter your passphrase to open student data.'), p, h('button', { class: 'primary', id: 'unlockbtn', onclick: go }, 'Unlock'), ui.lockError ? h('div', { class: 'msg bad', role: 'alert' }, ui.lockError) : null);
+    return h('div', { class: 'lock card' }, h('h2', {}, 'Phonics Plus is locked'), h('p', { class: 'hint' }, 'Enter your passphrase to open student data.'), p, h('button', { class: 'primary', id: 'unlockbtn', onclick: go }, 'Unlock'), ui.lockError ? h('div', { class: 'msg bad', role: 'alert' }, ui.lockError) : null);
   }
 
 
@@ -956,13 +956,13 @@ dialog#wl,dialog#help{width:min(640px,94vw);max-height:90vh;border:1px solid var
     ['Privacy', 'Student data stays on this computer and is never sent anywhere. You can add a passphrase in Data & settings. Do not clear the browser\u2019s site data.']
   ];
   function openGuide() { const dlg = document.getElementById('help'); dlg.replaceChildren(h('div', { class: 'dlgbody' }, h('div', { class: 'row between' }, h('h2', {}, 'Quick start'), h('button', { class: 'ghost', 'aria-label': 'Close', onclick: () => dlg.close() }, '\u00d7')), h('ol', { class: 'guide' }, GUIDE.map(([t, x]) => h('li', {}, h('b', {}, t + '. '), x))), h('p', { class: 'hint' }, 'Version ' + VERSION))); dlg.showModal(); }
-  function footer() { return h('p', { class: 'foot' }, 'PhonicsTrack v' + VERSION + ' \u00b7 Phonics Plus Foundation, Level 1 and Level 2 \u00b7 ', h('button', { class: 'link', id: 'guidebtn', onclick: openGuide }, 'Quick start guide')); }
+  function footer() { return h('p', { class: 'foot' }, 'Phonics Plus App v' + VERSION + ' \u00b7 Foundation, Level 1 and Level 2 \u00b7 ', h('button', { class: 'link', id: 'guidebtn', onclick: openGuide }, 'Quick start guide')); }
 
   // ---------- render ----------
   function render(keepFocus, focusWord) {
     const y = window.scrollY;
     $app.replaceChildren();
-    if (ui.locked) { const dl = document.getElementById('wl'); if (dl && dl.open) dl.close(); $app.append(h('header', {}, h('div', { class: 'brand' }, h('b', {}, 'Phonics Plus'), h('span', {}, ' tracker')), saveBadge()), viewLock()); return; }
+    if (ui.locked) { const dl = document.getElementById('wl'); if (dl && dl.open) dl.close(); $app.append(h('header', {}, h('div', { class: 'brand' }, h('b', {}, 'Phonics Plus'), h('span', {}, ' App')), saveBadge()), viewLock()); return; }
     $app.classList.toggle('wide', ui.tab === 'grid');
     const view = { groups: viewGroups, grid: viewGrid, students: viewStudents, assess: viewAssess, student: viewStudent, data: viewData }[ui.tab]();
     $app.append(header(), ...banners(), view, footer());
