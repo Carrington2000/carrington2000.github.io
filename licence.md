@@ -19,6 +19,8 @@ permalink: /licence/
 
 <p>The VLP Number Fluency page links to weekly files that repackage the Department's number fact fluency resources (Set A), which were made available to schools on Arc. They are reorganised by year level, term and week, and the original content remains © State of Victoria (Department of Education) 2026. The Department's Creative Commons licence terms and exceptions apply to that material, and the files are shared independently, not as an official Department product.</p>
 
+<p>The Spelling and Fluency Practice F–6 slides list words and decodable sentences that follow the sequence of the Department's Phonics Plus (F–2) and Literacy Skills (3–6) Victorian Lesson Plans. The underlying lesson content remains © State of Victoria (Department of Education), and the slides are shared independently, not as an official Department product.</p>
+
 <h2>Using and sharing these tools</h2>
 <p>These tools are free for teachers, education support staff, tutors and parents. Please credit the original work when you share it, and link back to this site instead of re-hosting copies so that people always get the current version. Do not present these tools as official Department resources.</p>
 <p>The Department <a href="https://www2.education.vic.gov.au/pal/intellectual-property-and-copyright/policy" target="_blank" rel="noopener noreferrer">holds the intellectual property</a> in work its employees create, and its guidance encourages sharing original teaching materials under a Creative Commons licence.</p>
