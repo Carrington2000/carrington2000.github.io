@@ -6,7 +6,7 @@ share-img: /assets/img/phonicsplusapp.png'
 permalink: /phonicsplusapp/
 ---
 <div class="hero-header">
-  <h1 class="hero-title">Phonics Track App</h1>
+  <h1 class="hero-title">Phonics Plus App</h1>
 </div>
 <h1>Monitor student achievement in decoding and identify explicit teaching & learning opportunities</h1>
 <div style="display: flex; align-items: baseline; gap: 10px;">
