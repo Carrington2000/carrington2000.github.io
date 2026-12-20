@@ -45,6 +45,7 @@ navbar-links:
     # - South Australian Spelling Test Analysis: "/sast/"
     # - Spelling Test Tracking: "/stt/"
   Numeracy:
+    - VLP Number Fluency: "/numberfluency/"
     - OCHRE Maths Bulk Downloader: "/mathdwnld/"
 
 ################
