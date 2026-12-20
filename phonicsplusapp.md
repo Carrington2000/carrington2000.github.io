@@ -2,7 +2,7 @@
 layout: page
 share-title: "Phonics Plus App"
 share-description: "Phonics Plus App for student tracking and analysis"
-share-img: /assets/img/phonicsplusapp.png'
+share-img: /assets/img/phonicsplus-groups.png
 permalink: /phonicsplusapp/
 ---
 <div class="hero-header">
@@ -27,7 +27,10 @@ permalink: /phonicsplusapp/
 
 
 <p class="center-text">
-  <img src="{{ '/assets/img/phonicsplusapp.png' | relative_url }}" alt="Phonics Plus App" />
+  <img src="{{ '/assets/img/phonicsplus-groups.png' | relative_url }}" alt="Today's groups: students with the same next step are grouped, with a print and PDF word list for each group" style="max-width:100%; height:auto;" />
+</p>
+<p class="center-text">
+  <img src="{{ '/assets/img/phonicsplus-overview.png' | relative_url }}" alt="Class overview: every student across all 36 phonics sets, coloured by achievement" style="max-width:100%; height:auto;" />
 </p>
 
 <h2>Description</h2>
