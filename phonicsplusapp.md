@@ -7,6 +7,15 @@ head-extra:
 share-img: /assets/img/phonicsplus-groups.png
 permalink: /phonicsplusapp/
 ---
+<style>
+@font-face { font-family: "Phonics Gothic"; font-weight: 400; font-style: normal; font-display: swap; src: url("{{ '/assets/fonts/PhonicsGothic-Regular.ttf' | relative_url }}") format("truetype"); }
+@font-face { font-family: "Phonics Gothic"; font-weight: 700; font-style: normal; font-display: swap; src: url("{{ '/assets/fonts/PhonicsGothic-Bold.ttf' | relative_url }}") format("truetype"); }
+:root {
+  --header-font: "Century Gothic", CenturyGothic, "Phonics Gothic", "Apple Gothic", Verdana, sans-serif;
+  --body-font: "Century Gothic", CenturyGothic, "Phonics Gothic", "Apple Gothic", Verdana, sans-serif;
+}
+body, .hero-header, .hero-title, .btn { font-family: var(--body-font); }
+</style>
 <div class="hero-header">
   <h1 class="hero-title">Phonics Plus App</h1>
 </div>
@@ -69,5 +78,7 @@ permalink: /phonicsplusapp/
 <p>Chrome and Edge give the full experience, including linking a data file. Other browsers can open the tool but do not support linked data files.</p>
 <h3>Can I use it with a program other than Phonics Plus?</h3>
 <p>Yes. Any systematic synthetic phonics program that teaches graphemes in a similar sequence can be tracked set by set.</p>
+<h3>What font does it use?</h3>
+<p>Century Gothic, so the letters a, b and d match the handwriting letterforms taught in class. On a computer without Century Gothic, the app and its PDFs use an open font with the same geometric shapes, including the single-storey a.</p>
 <h3>Is it free?</h3>
 <p>Yes. Please read the <a href="{{ '/licence/' | relative_url }}">licence and attribution</a> page for how to credit it.</p>

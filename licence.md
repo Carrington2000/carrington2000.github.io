@@ -36,6 +36,9 @@ permalink: /licence/
 <p>The Google Sheets on this site, including the Phonics Plus dashboard, the Fountas &amp; Pinnell Tracker and the Writing Moderation Dashboard, are templates. When you make a copy, it belongs to your own Google account. Any student names or results you enter stay in your copy. The author does not receive, collect or have access to that data. Schools remain responsible for storing student information in line with their own privacy policies and Department requirements.</p>
 <p>This site uses analytics to count visits to its pages.</p>
 
+<h2>Fonts</h2>
+<p>The Phonics Plus app prefers Century Gothic when it is installed. Otherwise it uses "Phonics Gothic", a subset of TeX Gyre Adventor (GUST e-foundry, distributed under the GUST Font License) renamed as the licence requires. Century Gothic is a Microsoft font and is not included with these tools.</p>
+
 <h2>Contact</h2>
 <p>Questions or corrections: <a href="mailto:aaron.johnson@education.vic.gov.au">aaron.johnson@education.vic.gov.au</a>.</p>
 
