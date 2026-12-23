@@ -1,6 +1,6 @@
 ---
 layout: page
-share-title: "Victorian Lesson Plan curriculum scope and sequence for composite schools"
+share-title: "Composite class scope and sequence: Victorian Lesson Plans F-6"
 share-description: "Free two-year literacy and numeracy scope and sequence for composite primary schools, Foundation to Level 6, built around the Victorian Lesson Plans and the Mixed-Age VLP Guidance."
 share-img: /assets/img/curriculum-layer2-literacy.png
 permalink: /curriculum/

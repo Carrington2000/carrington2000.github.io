@@ -63,7 +63,7 @@ permalink: /phonicsplussheet/
 <div class="video-embed">
   <iframe
     src="https://www.youtube.com/embed/Fz9DdXV-gFk?si=Maiw8tfIgs5z-gVe" 
-    title="YouTube video player"
+    title="Video: getting started with the Phonics Plus Dashboard"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     referrerpolicy="strict-origin-when-cross-origin"
     allowfullscreen
@@ -75,7 +75,7 @@ permalink: /phonicsplussheet/
 <div class="video-embed">
   <iframe
     src="https://www.youtube.com/embed/zZYT1Wr2Qo8?si=Si1hOFCZFrBgnBN1" 
-    title="YouTube video player"
+    title="Video: how educators might use the Phonics Plus Dashboard"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     referrerpolicy="strict-origin-when-cross-origin"
     allowfullscreen

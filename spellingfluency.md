@@ -1,6 +1,6 @@
 ---
 layout: page
-share-title: "Spelling and Fluency Practice F-6: weekly word-practice slides aligned to Victorian Lesson Plans"
+share-title: "Spelling and Fluency Practice F-6: free weekly slides (VLP)"
 share-description: "Free weekly spelling and fluency practice slides for Foundation to Level 6, matched to the words taught in Phonics Plus (F-2) and Literacy Skills (3-6) Victorian Lesson Plans."
 permalink: /spellingfluency/
 ---

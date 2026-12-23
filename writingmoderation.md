@@ -1,6 +1,6 @@
 ---
 layout: page
-share-title: "Writing Moderation Dashboard: free PLC moderation tool for NAPLAN-aligned writing"
+share-title: "Writing Moderation Dashboard: free NAPLAN-aligned PLC tool"
 share-description: "Free Google Sheets tool for PLCs to moderate Year 3 to 6 student writing against NAPLAN rubrics, estimate Victorian Curriculum levels, identify MTSS Tier 2 and 3 cohorts and learning goals, and track growth over time."
 share-img: /assets/img/writingmoderation-dashboard.png
 permalink: /writingmoderation/

@@ -7,11 +7,13 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "{{ page.share-title | default: page.title | default: site.title | strip_html | escape }}",
-  "description": "{{ page.share-description | default: site.description | strip_html | escape }}",
+  "name": {{ page.share-title | default: page.title | default: site.title | strip_html | jsonify }},
+  "description": {{ page.share-description | default: site.description | strip_html | jsonify }},
   "url": "{{ page.url | absolute_url }}",
   "inLanguage": "en-AU",
-  "isPartOf": { "@type": "WebSite", "name": "{{ site.title | escape }}", "url": "{{ site.url }}" }
+  {% if page.share-img %}"primaryImageOfPage": { "@type": "ImageObject", "url": "{{ page.share-img | absolute_url }}" },{% endif %}
+  "author": { "@type": "Person", "name": "Aaron Johnson", "url": "{{ site.url }}/" },
+  "isPartOf": { "@type": "WebSite", "name": "{{ site.title | escape }}", "url": "{{ site.url }}/" }
 }
 </script>
 
@@ -56,7 +58,7 @@
     {%- endif -%}
   {% endcapture %}
   {% if author != "" %}
-  <meta name="author" content="{{ author }}">
+  <meta name="author" content="{{ site.title }}">
   {% endif %}
 
   <meta name="description" content="{{ description }}">

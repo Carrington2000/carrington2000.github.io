@@ -1,6 +1,6 @@
 ---
 layout: page
-share-title: "Formative Assessment Tracking: free literacy and numeracy trackers for composite schools"
+share-title: "Formative Assessment Tracking: free literacy and numeracy sheets"
 share-description: "Free Google Sheets for tracking literacy and numeracy formative assessment from Foundation to Year 6, aligned week by week with a composite school scope and sequence based on the Victorian Lesson Plans."
 share-img: /assets/img/formative-literacy-foundation.png
 permalink: /formativeassessment/
