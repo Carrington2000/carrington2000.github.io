@@ -80,6 +80,8 @@ permalink: /curriculum/
 </ul>
 <p>Some weeks are marked Teacher Developed, Teacher Choice or Flex-Week. Use these for your own units, re-teaching and extension.</p>
 
+<p>To record student progress against the sequence, see <a href="{{ '/formativeassessment/' | relative_url }}">Formative Assessment Tracking</a>.</p>
+
 <h2>Official resources</h2>
 <p>The lesson plans and their guidance are published by the Department on <a href="https://arc.educationapps.vic.gov.au/learning/sites/lesson-plans" target="_blank" rel="noopener noreferrer">Arc</a>. Many links in the files open Arc, so you may need to sign in. Check Arc for the current lesson plans and guidance.</p>
 

@@ -9,7 +9,7 @@ permalink: /licence/
 </div>
 
 <h2>Independent resources</h2>
-<p>The tools and resources on this site are made by a Victorian government school teacher. They include the Phonics Plus app and dashboard spreadsheet, the VLP Number Fluency and Spelling and Fluency Practice files, the Fountas &amp; Pinnell Tracker, the Writing Moderation Dashboard, the Curriculum Scope and Sequence for Composite Schools and the OCHRE Maths bulk downloader. They are independent resources. They are not official products of the Victorian Department of Education, the Victorian Government, the Victorian Curriculum and Assessment Authority (VCAA) or the Australian Curriculum, Assessment and Reporting Authority (ACARA), and none of these bodies endorses them. This site does not use their logos or branding.</p>
+<p>The tools and resources on this site are made by a Victorian government school teacher. They include the Phonics Plus app and dashboard spreadsheet, the VLP Number Fluency and Spelling and Fluency Practice files, the Fountas &amp; Pinnell Tracker, the Writing Moderation Dashboard, the Curriculum Scope and Sequence for Composite Schools, the Formative Assessment Tracking sheets and the OCHRE Maths bulk downloader. They are independent resources. They are not official products of the Victorian Department of Education, the Victorian Government, the Victorian Curriculum and Assessment Authority (VCAA) or the Australian Curriculum, Assessment and Reporting Authority (ACARA), and none of these bodies endorses them. This site does not use their logos or branding.</p>
 <p>Names such as "Phonics Plus", "Arc", "OCHRE", "NAPLAN" and "Fountas &amp; Pinnell" belong to their owners. They are used here only to describe what these tools are designed to support or work with. "Phonics Plus" is the name of the Department of Education's program. NAPLAN is a registered trademark of ACARA. The Writing Rope is a trademark of Joan Sedita (Keys to Literacy), and this site is not affiliated with Keys to Literacy.</p>
 
 <h2>Department of Education material</h2>
@@ -23,6 +23,8 @@ permalink: /licence/
 
 <p>The Curriculum Scope and Sequence for Composite Schools arranges and links to the Department's Victorian Lesson Plans over a two-year cycle and lists Victorian Curriculum F–10 Version 2.0 content description codes published by the VCAA. The lesson plans remain © State of Victoria (Department of Education). The sequencing for composite classes is the author's own work and is shared independently, not as a Department or VCAA product.</p>
 
+<p>The Formative Assessment Tracking sheets follow the same sequence. They list Victorian Curriculum F–10 Version 2.0 codes and link to Victorian Lesson Plan assessments on Arc. Those lesson plans and assessments remain © State of Victoria (Department of Education), and the sheets are shared independently, not as a Department or VCAA product.</p>
+
 <h2>ACARA material</h2>
 <p>The Writing Moderation Dashboard uses the criteria and score ranges of the NAPLAN Persuasive and Narrative writing marking guides published by the Australian Curriculum, Assessment and Reporting Authority (ACARA). Unless indicated otherwise, ACARA makes this material available under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International licence</a>. The licence does not cover logos or material owned by third parties. This site does not use any ACARA logos. Where this site reuses ACARA material, it is attributed as:</p>
 <blockquote><p>© Australian Curriculum, Assessment and Reporting Authority (ACARA) 2009 to present, unless otherwise indicated. This material was downloaded from the National Assessment Program website (nap.edu.au) and was modified. The material is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). ACARA does not endorse any product that uses this material.</p></blockquote>
@@ -35,7 +37,7 @@ permalink: /licence/
 
 <h2>Privacy</h2>
 <p>The Phonics Plus app runs entirely in your browser. Student data stays on your device and is never uploaded. The app itself loads no analytics and makes no network requests.</p>
-<p>The Google Sheets on this site, including the Phonics Plus dashboard, the Fountas &amp; Pinnell Tracker and the Writing Moderation Dashboard, are templates. When you make a copy, it belongs to your own Google account. Any student names or results you enter stay in your copy. The author does not receive, collect or have access to that data. Schools remain responsible for storing student information in line with their own privacy policies and Department requirements.</p>
+<p>The Google Sheets on this site, including the Phonics Plus dashboard, the Fountas &amp; Pinnell Tracker, the Writing Moderation Dashboard and the Formative Assessment Tracking sheets, are templates. When you make a copy, it belongs to your own Google account. Any student names or results you enter stay in your copy. The author does not receive, collect or have access to that data. Schools remain responsible for storing student information in line with their own privacy policies and Department requirements.</p>
 <p>This site uses analytics to count visits to its pages.</p>
 
 <h2>Fonts</h2>
