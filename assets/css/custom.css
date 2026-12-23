@@ -144,3 +144,9 @@ body { font-family: var(--body-font); }
   height: 100%;
   border: 0;
 }
+
+/* Let long dropdown items wrap on small screens */
+@media (max-width: 767.98px) {
+  .navbar-custom .nav-item.dropdown .dropdown-menu { min-width: 0; max-width: 100%; }
+  .navbar-custom .nav-item.dropdown .dropdown-menu .dropdown-item { white-space: normal; }
+}
